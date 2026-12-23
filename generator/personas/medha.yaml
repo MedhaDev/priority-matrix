@@ -118,7 +118,7 @@ tasks:
     do:
       - Fix broken link on portfolio site
       - Submit conference abstract before the deadline
-      - Finish job application before it closes
+      - Finish workshop registration before it closes
     schedule:
       - Learn dbt incremental models
       - Build the Airflow DAG for the priority app
@@ -127,7 +127,7 @@ tasks:
       - Practice SQL window functions
       - Sketch the Tableau dashboard layout
     delegate:
-      - Ask a friend to review my resume
+      - Ask a friend to review my case study
       - Get feedback on the portfolio from a mentor
     eliminate:
       - Compare note-taking apps
